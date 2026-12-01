@@ -58,4 +58,4 @@ meeting-minutes/
 - 本仓库仅含 Skill 本身的代码与文档；会议内容由使用者自行提供，不含任何真实会议数据。
 
 ---
-*草稿说明：本文件由助手 2026-11-30 根据本地包 `~/workspace/meeting-minutes-jiuyou.zip`（2026-11-25 打包，含 SKILL.md、scripts/build_minutes.py、evals）整理，仅供提交华为开发者作品展览馆时使用；公开仓库尚未建立，建立公开仓库须用户另行明确点头。*
+*说明：本文件由助手 2026-11-30 根据本地包 `~/workspace/meeting-minutes-jiuyou.zip`（2026-11-25 打包，含 SKILL.md、scripts/build_minutes.py、evals）整理，仅供提交华为开发者作品展览馆时使用；公开仓库已于 2026-11-30 建立：https://github.com/wanfengqi2022-del/jiuyou-huiyi-jiyao。*
